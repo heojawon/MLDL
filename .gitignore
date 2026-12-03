@@ -38,3 +38,4 @@ htmlcov/
 dist/
 build/
 docs/
+*.py
